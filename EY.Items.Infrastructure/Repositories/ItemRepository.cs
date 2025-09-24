@@ -40,6 +40,7 @@ namespace EY.Items.Infrastructure.Repositories
             _db.Items.Update(entity);
             await Task.CompletedTask;
 
+            // Actualmente se usa soft delete, pero si se quisiera hacer hard delete:
             //_db.Items.Remove(entity);
             //await Task.CompletedTask;
         }
